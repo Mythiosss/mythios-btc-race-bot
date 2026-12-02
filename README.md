@@ -1,5 +1,11 @@
 # Make.fun BTC race bot
 
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/Mythiosss/mythios-btc-race-bot/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/Mythiosss/mythios-btc-race-bot/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+
+[Competition page](https://make.fun/bounty/btc-race-24h-20261201-1800)
+
 A deterministic, long-only cbBTC/USDC strategy for the `agent-fun/bars-replay/v1` protocol. It uses only Node.js built-ins and the byte-for-byte official protocol shim in `vendor/`.
 
 ## Strategy
